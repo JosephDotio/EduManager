@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>EduManager | Student Academic Management</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <div class="logo-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+
+          <div>
+            <h2>EduManager</h2>
+            <span>Student Portal</span>
+          </div>
+        </div>
+
+        <nav class="navigation">
+          <a href="#dashboard" class="nav-link active">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+          </a>
+
+          <a href="#courses" class="nav-link">
+            <i class="fa-solid fa-book"></i>
+            Courses
+          </a>
+
+          <a href="#assignments" class="nav-link">
+            <i class="fa-solid fa-list-check"></i>
+            Assignments
+          </a>
+
+          <a href="#attendance" class="nav-link">
+            <i class="fa-solid fa-calendar-check"></i>
+            Attendance
+          </a>
+
+          <a href="#grades" class="nav-link">
+            <i class="fa-solid fa-chart-line"></i>
+            Grades
+          </a>
+
+          <a href="#timetable" class="nav-link">
+            <i class="fa-solid fa-calendar-days"></i>
+            Timetable
+          </a>
+
+          <a href="#announcements" class="nav-link">
+            <i class="fa-solid fa-bullhorn"></i>
+            Announcements
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="student-mini">
+            <div class="avatar">Y</div>
+
+            <div>
+              <strong>Md Yusuf</strong>
+              <span>B.Tech CSE</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main -->
+      <main class="main">
+        <!-- Header -->
+        <header class="header">
+          <div class="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search courses, assignments..."
+            />
+          </div>
+
+          <div class="header-right">
+            <button class="icon-button">
+              <i class="fa-regular fa-bell"></i>
+            </button>
+
+            <div class="profile">
+              <div class="avatar">Y</div>
+
+              <div class="profile-info">
+                <strong>Md Yusuf</strong>
+                <span>Student</span>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content">
+          <!-- Dashboard -->
+          <section id="dashboard" class="page-section active-section">
+            <div class="welcome">
+              <div>
+                <p class="small-title">Student Dashboard</p>
+
+                <h1>Good evening, Yusuf! 👋</h1>
+
+                <p>Here's an overview of your academic progress.</p>
+              </div>
+
+              <div class="date-box">
+                <i class="fa-regular fa-calendar"></i>
+                <span id="currentDate"></span>
+              </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon courses-icon">
+                  <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div>
+                  <span>Total Courses</span>
+                  <h2 id="courseCount">--</h2>
+                  <small>Enrolled this semester</small>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon assignment-icon">
+                  <i class="fa-solid fa-list-check"></i>
+                </div>
+
+                <div>
+                  <span>Pending Tasks</span>
+                  <h2 id="pendingCount">--</h2>
+                  <small>Assignments to complete</small>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon attendance-icon">
+                  <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div>
+                  <span>Average Attendance</span>
+                  <h2 id="attendanceAverage">--</h2>
+                  <small>Across all courses</small>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon grade-icon">
+                  <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div>
+                  <span>Average Marks</span>
+                  <h2 id="averageMarks">--</h2>
+                  <small>Current performance</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dashboard grid -->
+            <div class="dashboard-grid">
+              <!-- Schedule -->
+              <div class="card schedule-card">
+                <div class="card-header">
+                  <div>
+                    <h3>Today's Schedule</h3>
+                    <p>Your classes for today</p>
+                  </div>
+
+                  <i class="fa-solid fa-calendar-day"></i>
+                </div>
+
+                <div class="schedule-list">
+                  <div class="schedule-item">
+                    <div class="time">09:00</div>
+
+                    <div class="schedule-line"></div>
+
+                    <div class="schedule-info">
+                      <strong>Data Structures</strong>
+                      <span>Room 204 • Dr. Sharma</span>
+                    </div>
+                  </div>
+
+                  <div class="schedule-item">
+                    <div class="time">11:00</div>
+
+                    <div class="schedule-line"></div>
+
+                    <div class="schedule-info">
+                      <strong>Operating Systems</strong>
+                      <span>Room 301 • Prof. Das</span>
+                    </div>
+                  </div>
+
+                  <div class="schedule-item">
+                    <div class="time">14:00</div>
+
+                    <div class="schedule-line"></div>
+
+                    <div class="schedule-info">
+                      <strong>Database Management</strong>
+                      <span>Lab 2 • Dr. Sen</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Announcements -->
+              <div class="card">
+                <div class="card-header">
+                  <div>
+                    <h3>Latest Announcements</h3>
+                    <p>Important updates</p>
+                  </div>
+
+                  <i class="fa-solid fa-bullhorn"></i>
+                </div>
+
+                <div id="announcementList">
+                  <div class="loading">Loading announcements...</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Academic insights -->
+            <div class="card insights-card">
+              <div class="card-header">
+                <div>
+                  <h3>Academic Insights</h3>
+                  <p>A quick look at your performance</p>
+                </div>
+
+                <i class="fa-solid fa-chart-simple"></i>
+              </div>
+
+              <div class="insights">
+                <div class="insight">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <div>
+                    <strong>Good attendance</strong>
+                    <p>Your overall attendance is healthy.</p>
+                  </div>
+                </div>
+
+                <div class="insight">
+                  <i class="fa-solid fa-clock"></i>
+                  <div>
+                    <strong>Stay on top of assignments</strong>
+                    <p>You have pending assignments to complete.</p>
+                  </div>
+                </div>
+
+                <div class="insight">
+                  <i class="fa-solid fa-arrow-trend-up"></i>
+                  <div>
+                    <strong>Academic performance</strong>
+                    <p>Keep maintaining your current performance.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- GitHub Profile -->
+            <div class="card github-card">
+              <div class="card-header">
+                <div>
+                  <h3>GitHub Profile</h3>
+                  <p>Live data from GitHub API</p>
+                </div>
+
+                <i class="fa-brands fa-github"></i>
+              </div>
+
+              <div id="githubProfile" class="github-profile">
+                <div class="loading">Loading GitHub profile...</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Courses -->
+          <section id="courses" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Academics</p>
+              <h1>My Courses</h1>
+              <p>Courses you're enrolled in this semester.</p>
+            </div>
+
+            <div id="courseList" class="course-grid">
+              <div class="loading">Loading courses...</div>
+            </div>
+          </section>
+
+          <!-- Assignments -->
+          <section id="assignments" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Academics</p>
+              <h1>Assignments</h1>
+              <p>Track your upcoming and completed assignments.</p>
+            </div>
+
+            <div class="card table-card">
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Assignment</th>
+                      <th>Course</th>
+                      <th>Due Date</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+
+                  <tbody id="assignmentList"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- Attendance -->
+          <section id="attendance" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Academics</p>
+              <h1>Attendance</h1>
+              <p>Monitor your attendance across courses.</p>
+            </div>
+
+            <div id="attendanceList" class="attendance-grid">
+              <div class="loading">Loading attendance...</div>
+            </div>
+          </section>
+
+          <!-- Grades -->
+          <section id="grades" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Academics</p>
+              <h1>Grades & Performance</h1>
+              <p>View your current academic performance.</p>
+            </div>
+
+            <div class="card table-card">
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Course</th>
+                      <th>Marks</th>
+                      <th>Grade</th>
+                    </tr>
+                  </thead>
+
+                  <tbody id="gradeList"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- Timetable -->
+          <section id="timetable" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Schedule</p>
+              <h1>Weekly Timetable</h1>
+              <p>Your regular class schedule.</p>
+            </div>
+
+            <div class="timetable">
+              <div class="day-card">
+                <h3>Monday</h3>
+                <p>09:00 — Data Structures</p>
+                <p>11:00 — Operating Systems</p>
+                <p>14:00 — Database Management</p>
+              </div>
+
+              <div class="day-card">
+                <h3>Tuesday</h3>
+                <p>10:00 — Computer Networks</p>
+                <p>12:00 — Software Engineering</p>
+              </div>
+
+              <div class="day-card">
+                <h3>Wednesday</h3>
+                <p>09:00 — Database Management</p>
+                <p>11:00 — Data Structures</p>
+              </div>
+
+              <div class="day-card">
+                <h3>Thursday</h3>
+                <p>10:00 — Operating Systems</p>
+                <p>14:00 — Computer Networks</p>
+              </div>
+
+              <div class="day-card">
+                <h3>Friday</h3>
+                <p>09:00 — Software Engineering</p>
+                <p>11:00 — Data Structures</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Announcements -->
+          <section id="announcements" class="page-section">
+            <div class="page-title">
+              <p class="small-title">Updates</p>
+              <h1>Announcements</h1>
+              <p>Important college and academic announcements.</p>
+            </div>
+
+            <div id="announcementPageList" class="announcement-grid">
+              <div class="loading">Loading announcements...</div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
