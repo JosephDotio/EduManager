@@ -1,5 +1,4 @@
-const API_URL = "http://localhost:5001/api";
-
+const API_URL = "https://edumanager-api-6l1g.onrender.com";
 // =============================
 // Navigation
 // =============================
@@ -60,7 +59,7 @@ if (currentDate) {
 
 async function loadCourses() {
   try {
-    const response = await fetch(`${API_URL}/courses`);
+    const response = await fetch(`${API_URL}/api/courses`);
 
     const courses = await response.json();
 
@@ -121,7 +120,7 @@ async function loadCourses() {
 
 async function loadAssignments() {
   try {
-    const response = await fetch(`${API_URL}/assignments`);
+    const response = await fetch(`${API_URL}/api/assignments`);
 
     const assignments = await response.json();
 
@@ -178,7 +177,7 @@ async function loadAssignments() {
 
 async function loadAttendance() {
   try {
-    const response = await fetch(`${API_URL}/attendance`);
+    const response = await fetch(`${API_URL}/api/attendance`);
 
     const attendance = await response.json();
 
@@ -232,7 +231,7 @@ async function loadAttendance() {
 
 async function loadGrades() {
   try {
-    const response = await fetch(`${API_URL}/grades`);
+    const response = await fetch(`${API_URL}/api/grades`);
 
     const grades = await response.json();
 
@@ -277,7 +276,7 @@ async function loadGrades() {
 
 async function loadAnnouncements() {
   try {
-    const response = await fetch(`${API_URL}/announcements`);
+    const response = await fetch(`${API_URL}/api/announcements`);
 
     const announcements = await response.json();
 
