@@ -19,9 +19,9 @@ app.use(express.json());
 
 // Routes
 app.get("/", (req, res) => {
-    res.json({
-        message: "EduManager API is running 🚀"
-    });
+  res.json({
+    message: "EduManager API is running 🚀",
+  });
 });
 
 app.use("/api/courses", courseRoutes);
@@ -32,15 +32,15 @@ app.use("/api/announcements", announcementRoutes);
 
 // Connect MongoDB
 mongoose
-    .connect(process.env.MONGO_URI)
-    .then(() => {
-        console.log("MongoDB connected successfully ✅");
+  .connect(process.env.MONGO_URI)
+  .then(() => {
+    console.log("MongoDB connected successfully ✅");
 
-        app.listen(PORT, () => {
-            console.log(`Server running on http://localhost:${PORT}`);
-        });
-    })
-    .catch((error) => {
-        console.error("MongoDB connection failed ❌");
-        console.error(error.message);
+    app.listen(PORT, "0.0.0.0", () => {
+      console.log(`Server running on port ${PORT}`);
     });
+  })
+  .catch((error) => {
+    console.error("MongoDB connection failed ❌");
+    console.error(error.message);
+  });
